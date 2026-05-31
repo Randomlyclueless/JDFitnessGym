@@ -1,0 +1,135 @@
+.testimonials {
+  padding: 120px 60px;
+  background: #080808;
+  color: white;
+}
+
+.testimonials__header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.testimonials__tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid rgba(139,0,0,0.4);
+  color: #b00000;
+  border-radius: 4px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  margin-bottom: 24px;
+}
+
+.testimonials__title {
+  font-size: 82px;
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.testimonial__form {
+  max-width: 700px;
+  margin: 0 auto 70px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.testimonial__form input,
+.testimonial__form textarea {
+  padding: 18px;
+
+  border-radius: 16px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  background: rgba(255,255,255,0.03);
+
+  color: white;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.testimonial__form textarea {
+  min-height: 140px;
+  resize: none;
+}
+
+.testimonial__form button {
+  padding: 16px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: #8B0000;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+.testimonial__form button:hover {
+  background: #b00000;
+}
+
+.testimonials__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+
+  margin-top: 80px;
+}
+.testimonial__card {
+  width: 320px;
+  min-height: 320px;
+
+  padding: 32px;
+
+  border-radius: 28px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.4s ease;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.testimonial__card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(139,0,0,0.4);
+
+  box-shadow: 0 0 30px rgba(139,0,0,0.2);
+}
+
+.testimonial__stars {
+  color: #b00000;
+
+  font-size: 22px;
+
+  margin-bottom: 20px;
+}
+
+.testimonial__review {
+  color: #cfcfcf;
+
+  line-height: 1.8;
+}
+
+.testimonial__name {
+  margin-top: 24px;
+
+  color: white;
+}
